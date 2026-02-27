@@ -1,0 +1,29 @@
+body {
+    background: white url('images/wallpaper1.png') no-repeat content-box;
+}
+hello world
+
+
+li a {
+    color: green;
+    font-size: 1.5rem;
+    list-style-type: none;
+}
+
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center
+}
+
+ul li {
+    display: inline;
+    margin-right: 15px;
+    list-style-type: none;
+}
+
+h1 {
+    margin-left: 5px;
+    font-size: 2.3rem;
+}
